@@ -1,0 +1,1 @@
+Dynamic casting is the concept of changing one datatype to another where static casting is not possible,like to change o int type to enum  
