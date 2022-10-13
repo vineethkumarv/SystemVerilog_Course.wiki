@@ -99,7 +99,32 @@ Here, in the code of the module we would like to use the class **details** of th
 * Package cannot be static,extern,virtual,pure. 
 * We can import a package within a package but cannot write a package inside a package.
 * If two packages have similar functions,then we use package name followed by scope resolution operator to access that function. 
+  
+**Accessing a package without importing package.**  
+We can access package elements using scope resolution operator '::',as follows,
+  
+**Code:**
 
+    import hi::*;                                                                                                                                                                           
+                                                                                                    
+    function ironman;                                                                                   
+     $display("I am ironman of the module");                                                           
+    endfunction:ironman                                                                                 
+                                                                                                    
+    module one;                                                                                         
+                                                                                                    
+    initial begin                                                                                       
+    hi::ironman();                                                                                    
+    void'(pack::test());                                                                              
+    //assigning();throws runtime error as not a syntax fault assigning is a funcion of package 'pack' and  
+    // without scope resolution operator it is an error as package is not imported.                                          
+    end                                                                                                 
+    endmodule:one
+    
+Output:
+
+  
+lab link:https://github.com/vineethkumarv/vk/blob/master/packages/pack_without_import.sv
 
   
 
