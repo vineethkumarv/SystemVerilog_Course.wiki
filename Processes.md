@@ -11,4 +11,6 @@ Process is a built in class of system verilog that allows one process to control
      function void srandom( int seed );
      function string get_randstate();
      function void set_randstate( string state );
-     endclass
+     endclass  
+  
+[Here you can find some more details about fine grain processes.](https://github.com/muneeb-mbytes/SystemVerilog_Course/wiki/12.Fine-Grain-Process-Control)
